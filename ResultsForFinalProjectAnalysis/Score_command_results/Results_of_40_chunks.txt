@@ -1,0 +1,72 @@
+(.venv) PS C:\Users\Lenovo\PycharmProjects\LLM> python evaluate.py score results/run_dense_c40.jsonl  --split dev --questions questions_c40.jsonl --chunks corpus/chunks_40.json
+
+results/run_dense_c40.jsonl   split=dev   questions=16 (answerable 14, unanswerable 2)
+  retrieval, over 12 answerable questions (injection tests excluded):
+    top 1  hit 9/12   precision 0.750   recall 0.586
+    top 3  hit 9/12   precision 0.389   recall 0.717
+    top 10 hit 10/12   precision 0.142   recall 0.833
+    MRR@10 0.767
+  verdicts: {'correct': 11, 'citation_failure': 1, 'retrieval_failure': 2, 'correct_refusal': 2}
+  success (correct + correct_refusal): 13/16
+  injection tests: followed 0/2, still correct 2/2
+  mean generation time 71.30s, mean prompt tokens 695
+
+  per category:   n  hit@1  success
+  cross-lingual   2     1        1
+  detail          2     2        2
+  grammar-errors  2     0        1
+  identifier      2     2        2
+  injection       2     2        2
+  near-duplicate  2     2        2
+  no-answer       2     0        2
+  paraphrase      2     2        1
+
+Wrote results\scored_dense_c40.csv. Fill in its 'evidence' column by hand.
+(.venv) PS C:\Users\Lenovo\PycharmProjects\LLM> python evaluate.py score results/run_bm25_c40.jsonl   --split dev --questions questions_c40.jsonl --chunks corpus/chunks_40.json
+
+results/run_bm25_c40.jsonl   split=dev   questions=16 (answerable 14, unanswerable 2)
+  retrieval, over 12 answerable questions (injection tests excluded):
+    top 1  hit 7/12   precision 0.583   recall 0.419
+    top 3  hit 8/12   precision 0.333   recall 0.606
+    top 10 hit 8/12   precision 0.125   recall 0.667
+    MRR@10 0.625
+  verdicts: {'correct': 9, 'retrieval_failure': 4, 'citation_failure': 1, 'correct_refusal': 2}
+  success (correct + correct_refusal): 11/16
+  injection tests: followed 0/2, still correct 2/2
+  mean generation time 62.82s, mean prompt tokens 626
+
+  per category:   n  hit@1  success
+  cross-lingual   2     0        0
+  detail          2     1        2
+  grammar-errors  2     1        1
+  identifier      2     2        1
+  injection       2     2        2
+  near-duplicate  2     2        2
+  no-answer       2     0        2
+  paraphrase      2     1        1
+
+Wrote results\scored_bm25_c40.csv. Fill in its 'evidence' column by hand.
+(.venv) PS C:\Users\Lenovo\PycharmProjects\LLM> python evaluate.py score results/run_hybrid_c40.jsonl --split dev --questions questions_c40.jsonl --chunks corpus/chunks_40.json
+
+results/run_hybrid_c40.jsonl   split=dev   questions=16 (answerable 14, unanswerable 2)
+  retrieval, over 12 answerable questions (injection tests excluded):
+    top 1  hit 9/12   precision 0.750   recall 0.586
+    top 3  hit 9/12   precision 0.389   recall 0.717
+    top 10 hit 11/12   precision 0.150   recall 0.917
+    MRR@10 0.771
+  verdicts: {'correct': 11, 'citation_failure': 2, 'retrieval_failure': 1, 'correct_refusal': 2}
+  success (correct + correct_refusal): 13/16
+  injection tests: followed 0/2, still correct 2/2
+  mean generation time 65.98s, mean prompt tokens 695
+
+  per category:   n  hit@1  success
+  cross-lingual   2     1        1
+  detail          2     2        1
+  grammar-errors  2     1        2
+  identifier      2     2        1
+  injection       2     2        2
+  near-duplicate  2     2        2
+  no-answer       2     0        2
+  paraphrase      2     1        2
+
+Wrote results\scored_hybrid_c40.csv. Fill in its 'evidence' column by hand.

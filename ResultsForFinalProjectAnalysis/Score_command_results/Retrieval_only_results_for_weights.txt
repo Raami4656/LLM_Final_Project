@@ -1,0 +1,100 @@
+(.venv) PS C:\Users\Lenovo\PycharmProjects\LLM> python evaluate.py score results/run_hybrid_w0.3.jsonl --split dev
+
+results/run_hybrid_w0.3.jsonl   split=dev   questions=16 (answerable 14, unanswerable 2)
+  retrieval, over 12 answerable questions (injection tests excluded):
+    top 1  hit 8/12   precision 0.667   recall 0.433
+    top 3  hit 10/12   precision 0.444   recall 0.800
+    top 10 hit 10/12   precision 0.150   recall 0.833
+    MRR@10 0.750
+
+  per category:   n  hit@1  success
+  cross-lingual   2     1        -
+  detail          2     2        -
+  grammar-errors  2     0        -
+  identifier      2     2        -
+  injection       2     2        -
+  near-duplicate  2     2        -
+  no-answer       2     0        -
+  paraphrase      2     1        -
+
+Wrote results\scored_hybrid_w0.3.csv. Fill in its 'evidence' column by hand.
+(.venv) PS C:\Users\Lenovo\PycharmProjects\LLM> python evaluate.py score results/run_hybrid_w0.5.jsonl --split dev
+
+results/run_hybrid_w0.5.jsonl   split=dev   questions=16 (answerable 14, unanswerable 2)
+  retrieval, over 12 answerable questions (injection tests excluded):
+    top 1  hit 8/12   precision 0.667   recall 0.433
+    top 3  hit 10/12   precision 0.444   recall 0.800
+    top 10 hit 10/12   precision 0.150   recall 0.833
+    MRR@10 0.750
+
+  per category:   n  hit@1  success
+  cross-lingual   2     1        -
+  detail          2     2        -
+  grammar-errors  2     0        -
+  identifier      2     2        -
+  injection       2     2        -
+  near-duplicate  2     2        -
+  no-answer       2     0        -
+  paraphrase      2     1        -
+
+Wrote results\scored_hybrid_w0.5.csv. Fill in its 'evidence' column by hand.
+(.venv) PS C:\Users\Lenovo\PycharmProjects\LLM> python evaluate.py score results/run_hybrid_w0.7.jsonl --split dev
+
+results/run_hybrid_w0.7.jsonl   split=dev   questions=16 (answerable 14, unanswerable 2)
+  retrieval, over 12 answerable questions (injection tests excluded):
+    top 1  hit 8/12   precision 0.667   recall 0.433
+    top 3  hit 10/12   precision 0.417   recall 0.758
+    top 10 hit 10/12   precision 0.150   recall 0.833
+    MRR@10 0.750
+
+  per category:   n  hit@1  success
+  cross-lingual   2     1        -
+  detail          2     2        -
+  grammar-errors  2     0        -
+  identifier      2     2        -
+  injection       2     2        -
+  near-duplicate  2     2        -
+  no-answer       2     0        -
+  paraphrase      2     1        -
+
+Wrote results\scored_hybrid_w0.7.csv. Fill in its 'evidence' column by hand.
+(.venv) PS C:\Users\Lenovo\PycharmProjects\LLM> python evaluate.py score results/run_hybrid_w0.8.jsonl --split dev
+
+results/run_hybrid_w0.8.jsonl   split=dev   questions=16 (answerable 14, unanswerable 2)
+  retrieval, over 12 answerable questions (injection tests excluded):
+    top 1  hit 8/12   precision 0.667   recall 0.433
+    top 3  hit 10/12   precision 0.417   recall 0.758
+    top 10 hit 11/12   precision 0.158   recall 0.917
+    MRR@10 0.760
+
+  per category:   n  hit@1  success
+  cross-lingual   2     1        -
+  detail          2     2        -
+  grammar-errors  2     0        -
+  identifier      2     2        -
+  injection       2     2        -
+  near-duplicate  2     2        -
+  no-answer       2     0        -
+  paraphrase      2     1        -
+
+Wrote results\scored_hybrid_w0.8.csv. Fill in its 'evidence' column by hand.
+(.venv) PS C:\Users\Lenovo\PycharmProjects\LLM> python evaluate.py score results/run_hybrid_w0.9.jsonl --split dev
+
+results/run_hybrid_w0.9.jsonl   split=dev   questions=16 (answerable 14, unanswerable 2)
+  retrieval, over 12 answerable questions (injection tests excluded):
+    top 1  hit 8/12   precision 0.667   recall 0.433
+    top 3  hit 10/12   precision 0.417   recall 0.758
+    top 10 hit 11/12   precision 0.158   recall 0.917
+    MRR@10 0.764
+
+  per category:   n  hit@1  success
+  cross-lingual   2     1        -
+  detail          2     2        -
+  grammar-errors  2     0        -
+  identifier      2     2        -
+  injection       2     2        -
+  near-duplicate  2     2        -
+  no-answer       2     0        -
+  paraphrase      2     1        -
+
+Wrote results\scored_hybrid_w0.9.csv. Fill in its 'evidence' column by hand.

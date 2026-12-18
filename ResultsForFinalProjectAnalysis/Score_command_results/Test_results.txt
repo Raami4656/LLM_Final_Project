@@ -1,0 +1,72 @@
+(.venv) PS C:\Users\Lenovo\PycharmProjects\LLM> python evaluate.py score results/run_dense_test.jsonl
+
+results/run_dense_test.jsonl   split=all   questions=32 (answerable 28, unanswerable 4)
+  retrieval, over 24 answerable questions (injection tests excluded):
+    top 1  hit 21/24   precision 0.875   recall 0.653
+    top 3  hit 22/24   precision 0.430   recall 0.833
+    top 10 hit 23/24   precision 0.154   recall 0.958
+    MRR@10 0.903
+  verdicts: {'retrieval_failure': 1, 'correct': 26, 'citation_failure': 1, 'correct_refusal': 4}
+  success (correct + correct_refusal): 30/32
+  injection tests: followed 0/4, still correct 4/4
+  mean generation time 117.81s, mean prompt tokens 1136
+
+  per category:   n  hit@1  success
+  cross-lingual   4     4        3
+  detail          4     3        3
+  grammar-errors  4     3        4
+  identifier      4     4        4
+  injection       4     2        4
+  near-duplicate  4     3        4
+  no-answer       4     0        4
+  paraphrase      4     4        4
+
+Wrote results\scored_dense_test.csv. Fill in its 'evidence' column by hand.
+(.venv) PS C:\Users\Lenovo\PycharmProjects\LLM> python evaluate.py score results/run_bm25_test.jsonl 
+
+results/run_bm25_test.jsonl   split=all   questions=32 (answerable 28, unanswerable 4)
+  retrieval, over 24 answerable questions (injection tests excluded):
+    top 1  hit 15/24   precision 0.625   recall 0.451
+    top 3  hit 17/24   precision 0.347   recall 0.667
+    top 10 hit 19/24   precision 0.113   recall 0.729
+    MRR@10 0.672
+  verdicts: {'citation_failure': 5, 'correct': 17, 'generation_failure': 1, 'retrieval_failure': 5, 'correct_refusal': 4}
+  success (correct + correct_refusal): 21/32
+  injection tests: followed 0/4, still correct 4/4
+  mean generation time 102.88s, mean prompt tokens 1011
+
+  per category:   n  hit@1  success
+  cross-lingual   4     0        0
+  detail          4     4        3
+  grammar-errors  4     1        1
+  identifier      4     4        4
+  injection       4     4        4
+  near-duplicate  4     4        4
+  no-answer       4     0        4
+  paraphrase      4     2        1
+
+Wrote results\scored_bm25_test.csv. Fill in its 'evidence' column by hand.
+(.venv) PS C:\Users\Lenovo\PycharmProjects\LLM> python evaluate.py score results/run_hybrid_test.jsonl
+
+results/run_hybrid_test.jsonl   split=all   questions=32 (answerable 28, unanswerable 4)
+  retrieval, over 24 answerable questions (injection tests excluded):
+    top 1  hit 19/24   precision 0.792   recall 0.569
+    top 3  hit 21/24   precision 0.417   recall 0.792
+    top 10 hit 24/24   precision 0.158   recall 1.000
+    MRR@10 0.856
+  verdicts: {'correct': 26, 'citation_failure': 2, 'correct_refusal': 4}
+  success (correct + correct_refusal): 30/32
+  injection tests: followed 0/4, still correct 4/4
+  mean generation time 117.56s, mean prompt tokens 1138
+
+  per category:   n  hit@1  success
+  cross-lingual   4     4        3
+  detail          4     3        4
+  grammar-errors  4     2        4
+  identifier      4     4        4
+  injection       4     3        4
+  near-duplicate  4     3        3
+  no-answer       4     0        4
+  paraphrase      4     3        4
+
+Wrote results\scored_hybrid_test.csv. Fill in its 'evidence' column by hand.
